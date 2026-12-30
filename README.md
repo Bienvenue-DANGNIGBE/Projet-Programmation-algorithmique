@@ -1,6 +1,6 @@
 # Machine Learning : programmation algorithmique
 
-Quatre notebooks Python dans lesquels des algorithmes d’optimisation et d’estimation sont implémentés « à la main » avec NumPy, puis étudiés sur des données synthétiques.
+Quatre notebooks Python dans lesquels des algorithmes d’optimisation et d’estimation sont implémentés « from scratch » avec NumPy, puis étudiés sur des données synthétiques.
 
 ## Contenu
 
@@ -57,10 +57,5 @@ cd <dossier-contenant-les-notebooks>
 jupyter notebook
 ```
 
-Ouvrez un notebook, puis exécutez les cellules dans l’ordre (*Run All*). Les graines aléatoires sont fixées pour la reproductibilité.
 
-Le projet 3 est nettement plus long à exécuter que les autres (plusieurs minutes, surtout la dernière expérience).
 
-## Auteur
-
-Zagalo
